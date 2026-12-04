@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use TrustBench in research or teaching, please cite it as below."
+title: "TrustBench"
+type: software
+version: "0.1.1"
+date-released: 2026-09-03
+license: MIT
+authors:
+  - family-names: Gowda
+    given-names: Krishna V.
+    orcid: "https://orcid.org/0009-0006-8712-2183"
+    affiliation: "Vidyashilp University"
+repository-code: "https://github.com/Krishna-V-Gowda/TrustBench"
+abstract: "Exact-source verification of analytical software against independent statistical references and metamorphic invariants."
+keywords:
+  - "metamorphic testing"
+  - "differential testing"
+  - "statistical software"
+  - "reproducibility"
+  - "data quality"
